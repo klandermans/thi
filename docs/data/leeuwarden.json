@@ -2,42 +2,10 @@
     "station": "Leeuwarden",
     "lat": 53.22,
     "lon": 5.75,
-    "updated_at": "2026-12-13 08:41:02",
+    "updated_at": "2026-12-13 11:41:02",
     "forecast": [
         {
-            "Tijd": "13-12-2026 09:00",
-            "Temp_Out": 9.0,
-            "RH": 89.0,
-            "THI_Out": 48.8,
-            "THI_In": 55.4,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "13-12-2026 10:00",
-            "Temp_Out": 9.0,
-            "RH": 88.0,
-            "THI_Out": 48.8,
-            "THI_In": 55.4,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "13-12-2026 11:00",
-            "Temp_Out": 9.0,
-            "RH": 88.0,
-            "THI_Out": 48.8,
-            "THI_In": 55.4,
-            "Advies": "Geen alert"
-        },
-        {
             "Tijd": "13-12-2026 12:00",
-            "Temp_Out": 9.0,
-            "RH": 86.0,
-            "THI_Out": 49.0,
-            "THI_In": 55.4,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "13-12-2026 13:00",
             "Temp_Out": 9.0,
             "RH": 84.0,
             "THI_Out": 49.1,
@@ -45,10 +13,18 @@
             "Advies": "Geen alert"
         },
         {
-            "Tijd": "13-12-2026 14:00",
+            "Tijd": "13-12-2026 13:00",
             "Temp_Out": 9.0,
             "RH": 83.0,
             "THI_Out": 49.1,
+            "THI_In": 55.5,
+            "Advies": "Geen alert"
+        },
+        {
+            "Tijd": "13-12-2026 14:00",
+            "Temp_Out": 9.0,
+            "RH": 82.0,
+            "THI_Out": 49.2,
             "THI_In": 55.5,
             "Advies": "Geen alert"
         },
