@@ -2,38 +2,14 @@
     "station": "Leeuwarden",
     "lat": 53.22,
     "lon": 5.75,
-    "updated_at": "2026-12-27 11:41:03",
+    "updated_at": "2026-12-27 14:41:02",
     "forecast": [
-        {
-            "Tijd": "27-12-2026 12:00",
-            "Temp_Out": 8.0,
-            "RH": 79.0,
-            "THI_Out": 47.7,
-            "THI_In": 54.2,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "27-12-2026 13:00",
-            "Temp_Out": 8.0,
-            "RH": 78.0,
-            "THI_Out": 47.8,
-            "THI_In": 54.3,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "27-12-2026 14:00",
-            "Temp_Out": 8.0,
-            "RH": 77.0,
-            "THI_Out": 47.9,
-            "THI_In": 54.3,
-            "Advies": "Geen alert"
-        },
         {
             "Tijd": "27-12-2026 15:00",
             "Temp_Out": 8.0,
-            "RH": 78.0,
-            "THI_Out": 47.8,
-            "THI_In": 54.3,
+            "RH": 80.0,
+            "THI_Out": 47.7,
+            "THI_In": 54.2,
             "Advies": "Geen alert"
         },
         {
@@ -55,32 +31,32 @@
         {
             "Tijd": "27-12-2026 18:00",
             "Temp_Out": 8.0,
-            "RH": 82.0,
-            "THI_Out": 47.6,
-            "THI_In": 54.2,
+            "RH": 83.0,
+            "THI_Out": 47.5,
+            "THI_In": 54.1,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "27-12-2026 19:00",
             "Temp_Out": 8.0,
-            "RH": 82.0,
-            "THI_Out": 47.6,
-            "THI_In": 54.2,
+            "RH": 83.0,
+            "THI_Out": 47.5,
+            "THI_In": 54.1,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "27-12-2026 20:00",
             "Temp_Out": 8.0,
-            "RH": 81.0,
-            "THI_Out": 47.6,
-            "THI_In": 54.2,
+            "RH": 83.0,
+            "THI_Out": 47.5,
+            "THI_In": 54.1,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "27-12-2026 21:00",
             "Temp_Out": 8.0,
-            "RH": 85.0,
-            "THI_Out": 47.4,
+            "RH": 86.0,
+            "THI_Out": 47.3,
             "THI_In": 54.1,
             "Advies": "Geen alert"
         },
@@ -127,7 +103,7 @@
         {
             "Tijd": "28-12-2026 03:00",
             "Temp_Out": 10.0,
-            "RH": 91.0,
+            "RH": 92.0,
             "THI_Out": 50.4,
             "THI_In": 56.7,
             "Advies": "Geen alert"
@@ -135,7 +111,7 @@
         {
             "Tijd": "28-12-2026 04:00",
             "Temp_Out": 10.0,
-            "RH": 90.0,
+            "RH": 91.0,
             "THI_Out": 50.4,
             "THI_In": 56.7,
             "Advies": "Geen alert"
@@ -143,23 +119,23 @@
         {
             "Tijd": "28-12-2026 05:00",
             "Temp_Out": 10.0,
-            "RH": 89.0,
-            "THI_Out": 50.5,
+            "RH": 91.0,
+            "THI_Out": 50.4,
             "THI_In": 56.7,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "28-12-2026 06:00",
             "Temp_Out": 10.0,
-            "RH": 88.0,
-            "THI_Out": 50.5,
+            "RH": 90.0,
+            "THI_Out": 50.4,
             "THI_In": 56.7,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "28-12-2026 07:00",
             "Temp_Out": 10.0,
-            "RH": 88.0,
+            "RH": 89.0,
             "THI_Out": 50.5,
             "THI_In": 56.7,
             "Advies": "Geen alert"
@@ -167,15 +143,15 @@
         {
             "Tijd": "28-12-2026 08:00",
             "Temp_Out": 10.0,
-            "RH": 86.0,
-            "THI_Out": 50.6,
+            "RH": 85.0,
+            "THI_Out": 50.7,
             "THI_In": 56.8,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "28-12-2026 09:00",
             "Temp_Out": 10.0,
-            "RH": 86.0,
+            "RH": 87.0,
             "THI_Out": 50.6,
             "THI_In": 56.8,
             "Advies": "Geen alert"
@@ -183,8 +159,8 @@
         {
             "Tijd": "28-12-2026 10:00",
             "Temp_Out": 10.0,
-            "RH": 84.0,
-            "THI_Out": 50.7,
+            "RH": 87.0,
+            "THI_Out": 50.6,
             "THI_In": 56.8,
             "Advies": "Geen alert"
         },
@@ -215,8 +191,8 @@
         {
             "Tijd": "28-12-2026 14:00",
             "Temp_Out": 10.0,
-            "RH": 79.0,
-            "THI_Out": 50.9,
+            "RH": 78.0,
+            "THI_Out": 51.0,
             "THI_In": 56.8,
             "Advies": "Geen alert"
         },
@@ -231,23 +207,23 @@
         {
             "Tijd": "28-12-2026 16:00",
             "Temp_Out": 9.0,
-            "RH": 78.0,
-            "THI_Out": 49.4,
+            "RH": 81.0,
+            "THI_Out": 49.2,
             "THI_In": 55.5,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "28-12-2026 17:00",
             "Temp_Out": 9.0,
-            "RH": 80.0,
-            "THI_Out": 49.3,
+            "RH": 81.0,
+            "THI_Out": 49.2,
             "THI_In": 55.5,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "28-12-2026 18:00",
             "Temp_Out": 9.0,
-            "RH": 79.0,
+            "RH": 80.0,
             "THI_Out": 49.3,
             "THI_In": 55.5,
             "Advies": "Geen alert"
@@ -255,7 +231,7 @@
         {
             "Tijd": "28-12-2026 19:00",
             "Temp_Out": 9.0,
-            "RH": 79.0,
+            "RH": 80.0,
             "THI_Out": 49.3,
             "THI_In": 55.5,
             "Advies": "Geen alert"
@@ -263,8 +239,8 @@
         {
             "Tijd": "28-12-2026 20:00",
             "Temp_Out": 8.0,
-            "RH": 80.0,
-            "THI_Out": 47.7,
+            "RH": 81.0,
+            "THI_Out": 47.6,
             "THI_In": 54.2,
             "Advies": "Geen alert"
         },
@@ -295,8 +271,8 @@
         {
             "Tijd": "29-12-2026 00:00",
             "Temp_Out": 8.0,
-            "RH": 85.0,
-            "THI_Out": 47.4,
+            "RH": 86.0,
+            "THI_Out": 47.3,
             "THI_In": 54.1,
             "Advies": "Geen alert"
         },
@@ -311,31 +287,31 @@
         {
             "Tijd": "29-12-2026 02:00",
             "Temp_Out": 8.0,
-            "RH": 87.0,
-            "THI_Out": 47.2,
-            "THI_In": 54.0,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "29-12-2026 03:00",
-            "Temp_Out": 8.0,
             "RH": 86.0,
             "THI_Out": 47.3,
             "THI_In": 54.1,
             "Advies": "Geen alert"
         },
         {
+            "Tijd": "29-12-2026 03:00",
+            "Temp_Out": 8.0,
+            "RH": 84.0,
+            "THI_Out": 47.4,
+            "THI_In": 54.1,
+            "Advies": "Geen alert"
+        },
+        {
             "Tijd": "29-12-2026 04:00",
             "Temp_Out": 8.0,
-            "RH": 83.0,
-            "THI_Out": 47.5,
-            "THI_In": 54.1,
+            "RH": 81.0,
+            "THI_Out": 47.6,
+            "THI_In": 54.2,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "29-12-2026 05:00",
             "Temp_Out": 8.0,
-            "RH": 82.0,
+            "RH": 81.0,
             "THI_Out": 47.6,
             "THI_In": 54.2,
             "Advies": "Geen alert"
@@ -343,7 +319,7 @@
         {
             "Tijd": "29-12-2026 06:00",
             "Temp_Out": 8.0,
-            "RH": 82.0,
+            "RH": 81.0,
             "THI_Out": 47.6,
             "THI_In": 54.2,
             "Advies": "Geen alert"
@@ -351,8 +327,8 @@
         {
             "Tijd": "29-12-2026 07:00",
             "Temp_Out": 8.0,
-            "RH": 81.0,
-            "THI_Out": 47.6,
+            "RH": 80.0,
+            "THI_Out": 47.7,
             "THI_In": 54.2,
             "Advies": "Geen alert"
         },
@@ -367,9 +343,9 @@
         {
             "Tijd": "29-12-2026 09:00",
             "Temp_Out": 8.0,
-            "RH": 82.0,
-            "THI_Out": 47.6,
-            "THI_In": 54.2,
+            "RH": 83.0,
+            "THI_Out": 47.5,
+            "THI_In": 54.1,
             "Advies": "Geen alert"
         },
         {
@@ -383,7 +359,7 @@
         {
             "Tijd": "29-12-2026 11:00",
             "Temp_Out": 8.0,
-            "RH": 82.0,
+            "RH": 81.0,
             "THI_Out": 47.6,
             "THI_In": 54.2,
             "Advies": "Geen alert"
@@ -394,6 +370,46 @@
             "RH": 81.0,
             "THI_Out": 47.6,
             "THI_In": 54.2,
+            "Advies": "Geen alert"
+        },
+        {
+            "Tijd": "29-12-2026 13:00",
+            "Temp_Out": 8.0,
+            "RH": 80.0,
+            "THI_Out": 47.7,
+            "THI_In": 54.2,
+            "Advies": "Geen alert"
+        },
+        {
+            "Tijd": "29-12-2026 14:00",
+            "Temp_Out": 8.0,
+            "RH": 80.0,
+            "THI_Out": 47.7,
+            "THI_In": 54.2,
+            "Advies": "Geen alert"
+        },
+        {
+            "Tijd": "29-12-2026 15:00",
+            "Temp_Out": 8.0,
+            "RH": 81.0,
+            "THI_Out": 47.6,
+            "THI_In": 54.2,
+            "Advies": "Geen alert"
+        },
+        {
+            "Tijd": "29-12-2026 16:00",
+            "Temp_Out": 8.0,
+            "RH": 83.0,
+            "THI_Out": 47.5,
+            "THI_In": 54.1,
+            "Advies": "Geen alert"
+        },
+        {
+            "Tijd": "29-12-2026 17:00",
+            "Temp_Out": 8.0,
+            "RH": 85.0,
+            "THI_Out": 47.4,
+            "THI_In": 54.1,
             "Advies": "Geen alert"
         }
     ]
