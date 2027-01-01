@@ -2,30 +2,14 @@
     "station": "Leeuwarden",
     "lat": 53.22,
     "lon": 5.75,
-    "updated_at": "2027-01-01 14:41:02",
+    "updated_at": "2027-01-01 16:19:07",
     "forecast": [
-        {
-            "Tijd": "01-01-2027 15:00",
-            "Temp_Out": 4.0,
-            "RH": 87.0,
-            "THI_Out": 40.6,
-            "THI_In": 48.6,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "01-01-2027 16:00",
-            "Temp_Out": 4.0,
-            "RH": 88.0,
-            "THI_Out": 40.4,
-            "THI_In": 48.6,
-            "Advies": "Geen alert"
-        },
         {
             "Tijd": "01-01-2027 17:00",
             "Temp_Out": 4.0,
-            "RH": 90.0,
-            "THI_Out": 40.2,
-            "THI_In": 48.5,
+            "RH": 91.0,
+            "THI_Out": 40.1,
+            "THI_In": 48.4,
             "Advies": "Geen alert"
         },
         {
