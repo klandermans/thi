@@ -2,54 +2,30 @@
     "station": "Leeuwarden",
     "lat": 53.22,
     "lon": 5.75,
-    "updated_at": "2027-01-02 08:41:03",
+    "updated_at": "2027-01-02 11:41:04",
     "forecast": [
         {
-            "Tijd": "02-01-2027 09:00",
-            "Temp_Out": 2.0,
-            "RH": 93.0,
-            "THI_Out": 36.5,
-            "THI_In": 45.5,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "02-01-2027 10:00",
-            "Temp_Out": 3.0,
-            "RH": 91.0,
-            "THI_Out": 38.4,
-            "THI_In": 47.0,
-            "Advies": "Geen alert"
-        },
-        {
-            "Tijd": "02-01-2027 11:00",
-            "Temp_Out": 3.0,
-            "RH": 92.0,
-            "THI_Out": 38.3,
-            "THI_In": 47.0,
-            "Advies": "Geen alert"
-        },
-        {
             "Tijd": "02-01-2027 12:00",
-            "Temp_Out": 4.0,
+            "Temp_Out": 5.0,
             "RH": 87.0,
-            "THI_Out": 40.6,
-            "THI_In": 48.6,
+            "THI_Out": 42.2,
+            "THI_In": 50.0,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "02-01-2027 13:00",
-            "Temp_Out": 5.0,
+            "Temp_Out": 6.0,
             "RH": 83.0,
-            "THI_Out": 42.6,
-            "THI_In": 50.2,
+            "THI_Out": 44.2,
+            "THI_In": 51.5,
             "Advies": "Geen alert"
         },
         {
             "Tijd": "02-01-2027 14:00",
-            "Temp_Out": 5.0,
+            "Temp_Out": 6.0,
             "RH": 83.0,
-            "THI_Out": 42.6,
-            "THI_In": 50.2,
+            "THI_Out": 44.2,
+            "THI_In": 51.5,
             "Advies": "Geen alert"
         },
         {
